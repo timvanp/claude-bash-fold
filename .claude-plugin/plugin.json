@@ -1,0 +1,9 @@
+{
+  "name": "bash-fold",
+  "version": "0.1.0",
+  "description": "Folds Bash output in Claude Code to its first two lines, with a button to show the rest.",
+  "author": { "name": "Tim van Pappelendam" },
+  "license": "MIT",
+  "repository": "https://github.com/timvanp/claude-bash-fold",
+  "types": "./types/index.d.ts"
+}

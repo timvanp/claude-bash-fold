@@ -1,0 +1,15 @@
+{
+  "name": "claude-bash-fold",
+  "owner": {
+    "name": "Tim van Pappelendam"
+  },
+  "metadata": {
+    "description": "Makes Claude Code's Bash output a little easier on the eyes."
+  },
+  "plugins": [
+    {
+      "name": "bash-fold",
+      "source": "./"
+    }
+  ]
+}
